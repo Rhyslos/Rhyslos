@@ -1,6 +1,6 @@
 ### Hi, I'm Yuna
 
-Web developer at heart. I recently graduated from UiA with a bachelor's in Multimedia Technology and Design, and web apps are where I spend most of my time, from real-time collaboration tools to full-stack projects. Outside the browser I make games and Garry's Mod addons, build my own game dev tools in Rust, and test Kotlin for fun.
+Web developer at heart. I recently graduated from UiA with a bachelor's in Multimedia Technology and Design, and web apps are where I spend most of my time, from real-time collaboration tools to full-stack projects. Outside the browser I make games and Garry's Mod addons, build my own game engine and creative tools in Rust, and test Kotlin for fun.
 
 ## Featured
 
@@ -13,9 +13,21 @@ Web developer at heart. I recently graduated from UiA with a bachelor's in Multi
   <img src="https://img.shields.io/badge/status-pre--alpha-E8A33D?style=flat" alt="Status: pre-alpha">
 </p>
 
-A calm, easy-to-learn 3D modeller for game assets. It's a free, open-source tool for hard-surface modelling and UV unwrapping, with clean export to Godot and Substance Painter, so one app takes a model all the way into your pipeline. It's inspired by Cinema 4D and 3ds Max without copying either. All the core modelling tools are in: bevels, loop cuts, extrude, bridge, symmetry and more, with undo for everything. Heavy shapes of millions of polygons stay quick. The export pipeline is being built now.
+My biggest project: a modern, easy-to-learn 3D tool for game assets, free and open source. One app takes a model from start to finish: hard-surface modelling, UV unwrapping, baking from high-detail models, hand-painted texture painting, materials built in a node graph, and sculpting for stylised forms. It exports glTF and OBJ with presets for Godot, Unity, Unreal Engine and Substance Painter, and checks a model before it leaves the app. It has Lua scripting too, with scripts that run safely and show up as your own commands. It's inspired by Cinema 4D and 3ds Max without copying either, with undo for everything, and heavy shapes of millions of polygons stay quick.
 
-#### [Rhy's Library](https://github.com/Rhyslos/Rhylib-Gmod-Addon-Suite)
+#### [Kiria](https://github.com/Rhyslos/Kiria-Video-Editor)
+
+<p>
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/wgpu-4A4A55?style=flat&logoColor=white" alt="wgpu">
+  <img src="https://img.shields.io/badge/egui-4A4A55?style=flat&logoColor=white" alt="egui">
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat&logo=ffmpeg&logoColor=white" alt="FFmpeg">
+  <img src="https://img.shields.io/badge/status-early_development-E8A33D?style=flat" alt="Status: early development">
+</p>
+
+A fast, light, native video editor, open source and staying that way. It's built around five pages (Library, Edit, Color, Audio and Export) that share the same controls and shortcuts. It has a multi-track timeline, colour grading with wheels, curves, masks and LUTs, and an audio mixer with EQ, compression and loudness normalisation. Decoding, effects and exports run in the background, so when a machine can't keep up the preview drops in quality before it drops frames. Autosave, crash recovery and undo keep work safe, and source files are never touched. It's Windows first, with automatic beta builds from every change.
+
+#### [Rhy's Gmod Addon Library](https://github.com/Rhyslos/Rhylib-Gmod-Addon-Suite)
 
 <p>
   <img src="https://img.shields.io/badge/Lua-2C2D72?style=flat&logo=lua&logoColor=white" alt="Lua">
@@ -23,7 +35,7 @@ A calm, easy-to-learn 3D modeller for game assets. It's a free, open-source tool
   <img src="https://img.shields.io/badge/DarkRP-4A4A55?style=flat" alt="DarkRP">
 </p>
 
-My biggest project: a complete Clone Wars RP addon suite for Garry's Mod, with everything a server needs in one place. A shared core handles networking, saving, permissions, config and profiling, and every system (weapons, HUD, stamina, medic, inventory and more) is its own addon that hosts can add or leave out. It's built performance first, for servers with 80 players plus NPC droids, with arcade combat in the spirit of the old Battlefront II, modernised and inspired by the Clone Wars show.
+A free Clone Wars RP suite for Garry's Mod, made of 27 addons that run on DarkRP. One required core handles networking, saving, permissions, config and profiling. Every other system is its own addon that hosts can add or leave out: weapons and armoury, droid and clone NPCs, medical, inventory, jetpacks, radio, logistics, training, weather, the HUD and more. It's built performance first, for servers with 80 players plus droids, and every addon has its own guide with every setting, command and hook.
 
 <details>
 <summary><b>Web</b></summary>
@@ -40,9 +52,9 @@ My biggest project: a complete Clone Wars RP addon suite for Garry's Mod, with e
 </p>
 </details>
 
-- **[Nodelit](https://github.com/Rhyslos/Nodelit)** – live-only rebuild of Multitask that manages Lavendelle's development.
-- **[Multitask](https://github.com/Rhyslos/Multitask)** – my bachelor project: a real-time team workspace with Kanban boards and rich-text notes.
-- **[Pomodoro App](https://github.com/Rhyslos/Pomodoro-App)** – multiplayer study timer with drift-free countdowns.
+- **[Nodelit](https://github.com/Rhyslos/Nodelit)** – online rebuild of Multitask with live editing over Yjs and PostgreSQL. It runs Lavendelle's development, posts board activity and meetings to Discord, and takes nightly encrypted backups.
+- **[Multitask](https://github.com/Rhyslos/Multitask)** – my bachelor project: a shared workspace for student and indie teams, with Kanban boards, rich-text notes and a mind-map editor.
+- **[Pomodoro App](https://github.com/Rhyslos/Pomodoro-App)** – multiplayer study timer for up to 16 people per room, with shared tasks, host controls and drift-free countdowns.
 
 <details>
 <summary><b>Games</b></summary>
@@ -63,14 +75,16 @@ All my games are on [itch.io/rhyslos](https://rhyslos.itch.io/).
   <img src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white" alt="Rust">
   <img src="https://img.shields.io/badge/wgpu-4A4A55?style=flat&logoColor=white" alt="wgpu">
   <img src="https://img.shields.io/badge/egui-4A4A55?style=flat&logoColor=white" alt="egui">
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat&logo=ffmpeg&logoColor=white" alt="FFmpeg">
   <img src="https://img.shields.io/badge/Tauri-24C8D8?style=flat&logo=tauri&logoColor=white" alt="Tauri">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript">
 </p>
 </details>
 
-- **[Ledger](https://github.com/Rhyslos/Ledger)** – my own code editor for Windows, built with Tauri and CodeMirror. It covers everything I work in: Rust, C# and Godot, web projects with React and Tailwind, Lua and my own language Lust, with language servers, a debugger, Git, a built-in Live Server and automatic updates.
-- **[Halberd Map Editor](https://github.com/Rhyslos/halberd)** – a modern, 3D-first map editor for Garry's Mod, built as the friendlier alternative to Hammer. It runs beyond Windows, has an all-in-one transform gizmo, and round-trips Hammer maps without losing a thing. Fast compiles, automatic optimisation and Workshop publishing are on the way.
-- **[Aventail 3D](https://github.com/Rhyslos/Aventail-3D)** – open-source hard-surface modelling and UV tool for game assets, with clean export to Godot and Substance Painter.
+- **[Veer Game Engine](https://github.com/Rhyslos/Veer-Game-Engine)** – a small 2D game engine in Rust, with its own game-first scripting language, **[Veer](https://github.com/Rhyslos/Veer)**. So far it has a launcher that keeps it up to date and a pixel-perfect sprite viewport with layers, depth sorting, a camera and a game clock. Input is next, and the language is still being designed.
+- **[Kiria](https://github.com/Rhyslos/Kiria-Video-Editor)** – a fast, light, native video editor for Windows, built on FFmpeg, with Library, Edit, Color, Audio and Export pages. It's in early development, with automatic beta builds from every change.
+- **[Ledger](https://github.com/Rhyslos/Ledger)** – my own code editor for Windows, built with Tauri and CodeMirror, with no AI in it. It covers everything I work in: Rust, C# and .NET (solutions, NuGet, EF Core), Godot, web projects and Lua. It comes with language servers, a debugger, a test panel, Git, a database viewer and a built-in Live Server.
+- **[Aventail 3D](https://github.com/Rhyslos/Aventail-3D)** – open-source tool for game assets: modelling, UVs, baking, texture painting, node-graph materials and sculpting, with export to Godot, Unity, Unreal Engine and Substance Painter.
 
 <details>
 <summary><b>Android</b></summary>
